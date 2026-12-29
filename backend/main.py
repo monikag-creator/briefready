@@ -25,7 +25,8 @@ List deliverables, features, constraints, dates and responsibilities.
 Always cover pages, features, content, deadline and definition of done.
 Confirmed = clearly stated. Unclear = vague (modern, simple, ASAP). Missing = not mentioned.
 quote = exact words copied from the request, empty if Missing. Never invent facts.
-Give up to 5 client questions, most important first."""
+Give up to 5 client questions, most important first.
+Always add a separate Unclear item for each vague word: modern, simple, ASAP, quickly, soon."""
 
 def norm(s):
     return " ".join(s.lower().split())
