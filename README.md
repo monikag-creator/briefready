@@ -46,4 +46,4 @@ Bolt (frontend), Claude (planning and code help), Gemini (request analysis).
 ## Round 3 plan
 1. Update the brief from the client's reply
 2. Detect contradictory requirements
-3. Show change history
+3. Save briefs in a database with change history
